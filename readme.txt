@@ -1,5 +1,7 @@
 Orange Pi CM5 Support Patchset for uConsole
 
+Main repo: https://gitflic.ru/project/consensus/uconsole-opi-cm5
+
 Tested to work with Linux kernel 6.16+
 
 What doesn't work:
