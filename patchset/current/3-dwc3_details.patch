@@ -1,0 +1,12 @@
+diff '--color=auto' -ruN linux-6.16/drivers/usb/dwc3/core.c linux-6.16.mod/drivers/usb/dwc3/core.c
+--- linux-6.16/drivers/usb/dwc3/core.c	2025-07-28 00:26:38.000000000 +0300
++++ linux-6.16.mod/drivers/usb/dwc3/core.c	2025-08-17 22:42:00.215561212 +0300
+@@ -2291,7 +2291,7 @@
+ 
+ 	ret = dwc3_core_init(dwc);
+ 	if (ret) {
+-		dev_err_probe(dev, ret, "failed to initialize core\n");
++		dev_err_probe(dev, ret, "failed to initialize core (%d)\n", ret);
+ 		goto err_free_event_buffers;
+ 	}
+ 
